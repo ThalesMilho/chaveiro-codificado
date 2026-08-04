@@ -88,7 +88,7 @@ function vitePluginManusDebugCollector(): Plugin {
           {
             tag: "script",
             attrs: {
-              src: "/__manus__/debug-collector.js",
+              src: "__manus__/debug-collector.js",
               defer: true,
             },
             injectTo: "head",
@@ -204,9 +204,10 @@ function vitePluginStorageProxy(): Plugin {
 }
 
 const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector(), vitePluginStorageProxy()];
+const basePath = process.env.VITE_BASE_PATH || "/";
 
 export default defineConfig({
-  base: '/chaveiro-codificado/',
+  base: basePath,
   plugins,
   resolve: {
     alias: {
@@ -225,6 +226,9 @@ export default defineConfig({
     port: 3000,
     strictPort: false, // Will find next available port if 3000 is busy
     host: true,
+    watch: {
+      ignored: ["**/client/public/images/**"],
+    },
     allowedHosts: [
       ".manuspre.computer",
       ".manus.computer",

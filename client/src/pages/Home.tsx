@@ -9,6 +9,7 @@ export default function Home() {
   const whatsappLink = "https://wa.me/5562981650264?text=Vim%20do%20anúncio%2C%20preciso%20de%20ajuda%20com%20chave";
   const phoneLink = "tel:+5562981650264";
   const [showFloatingBtn, setShowFloatingBtn] = useState(false);
+  const imageBase = import.meta.env.BASE_URL.replace(/\/+$/, "") + "/";
 
   // Mostrar botão flutuante após 300px de scroll
   useEffect(() => {
@@ -122,7 +123,7 @@ export default function Home() {
 
       {/* Hero Section - Manchete Matadora */}
       <section className="pt-20 sm:pt-28 pb-8 sm:pb-12 px-4 text-center min-h-screen sm:min-h-screen flex items-center justify-center relative overflow-hidden" style={{
-        backgroundImage: 'url(/manus-storage/hero-bg-automotive-clean_be9f4ab5.webp)',
+        backgroundImage: `url(${imageBase}images/hero-bg-automotive-clean.webp)`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundAttachment: 'fixed',
@@ -263,7 +264,7 @@ export default function Home() {
             <div className="flex justify-center">
               <div className="w-full md:w-2/3 lg:w-1/2 h-96 rounded-lg overflow-hidden shadow-lg shadow-[#10b981]/20 border border-[#333333]">
                 <img
-                  src="/manus-storage/IMG-20260730-WA0087(1)_18d9fc96.jpg"
+                  src={`${imageBase}images/keying-automotive.jpg`}
                   alt="Codificação de chave automotiva no local com scanner profissional em Goiânia e Aparecida"
                   loading="lazy"
                   className="w-full h-full object-cover object-center"
@@ -290,7 +291,7 @@ export default function Home() {
             {/* Foto 1 - Fachada com altura fixa e object-fit cover */}
             <div className="w-full h-80 md:h-96 rounded-lg overflow-hidden shadow-lg shadow-[#10b981]/20 border border-[#333333]">
               <img
-                src="/manus-storage/unnamed(1)_ed115dd4.webp"
+                src={`${imageBase}images/loja-fachada.webp`}
                 alt="Fachada da loja física Chaveiro Codificado em Goiânia"
                 loading="lazy"
                 className="w-full h-full object-cover object-center"
@@ -300,7 +301,7 @@ export default function Home() {
             {/* Foto 2 - Balcão Interno com altura fixa e object-fit cover */}
             <div className="w-full h-80 md:h-96 rounded-lg overflow-hidden shadow-lg shadow-[#10b981]/20 border border-[#333333]">
               <img
-                src="/manus-storage/ChatGPTImage30dejul.de2026,12_12_14_c26d4e1d.png"
+                src={`${imageBase}images/loja-interior.png`}
                 alt="Interior da loja física Chaveiro Codificado com balcão e painel de chaves em Goiânia"
                 loading="lazy"
                 className="w-full h-full object-cover object-center"

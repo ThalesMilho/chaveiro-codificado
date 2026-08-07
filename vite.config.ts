@@ -204,7 +204,7 @@ function vitePluginStorageProxy(): Plugin {
 }
 
 const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector(), vitePluginStorageProxy()];
-const basePath = process.env.VITE_BASE_PATH || "/";
+const basePath = "/";
 
 export default defineConfig({
   base: basePath,

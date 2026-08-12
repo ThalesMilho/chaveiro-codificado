@@ -4,6 +4,7 @@
  */
 
 import { useState, useEffect } from 'react';
+import { Fingerprint } from 'lucide-react';
 
 export default function Home() {
   const whatsappLink = "https://wa.me/5562981650264?text=Vim%20do%20anúncio%2C%20preciso%20de%20ajuda%20com%20chave";
@@ -61,9 +62,9 @@ export default function Home() {
       link: "https://api.whatsapp.com/send/?phone=5562981650264&text=Ola,+vim+do+site.+Preciso+de+um+servico+para+minha+fechadura+(instalacao/reparo)",
     },
     {
-      icon: "🔑",
-      title: "Cópia de chaves",
-      desc: "Padrão, codificada, magnética, multiponto, de imóvel ou veículo.",
+      icon: "fingerprint",
+      title: "Instalação de fechaduras eletrônicas",
+      desc: "Instalação, configuração e manutenção de fechaduras digitais e biométricas para maior praticidade e segurança em sua casa ou empresa.",
       link: "https://api.whatsapp.com/send/?phone=5562981650264&text=Ola!+Vi+o+site+e+gostaria+de+fazer+uma+copia+de+chave",
     },
     {
@@ -85,6 +86,13 @@ export default function Home() {
       link: "https://api.whatsapp.com/send/?phone=5562981650264&text=Ola,+vim+do+site+e+preciso+de+um+servico+de+chaveiro.+Podem+me+ajudar?",
     },
   ];
+
+  const renderServiceIcon = (icon) => {
+    if (icon === "fingerprint") {
+      return <Fingerprint className="w-8 h-8 text-[#10b981]" />;
+    }
+    return icon;
+  };
 
   return (
     <div className="min-h-screen bg-[#1a1a1a] text-white pb-20 sm:pb-0">
@@ -191,7 +199,15 @@ export default function Home() {
               >
                 <div className="flex justify-between items-start">
                   <div className="flex-1">
-                    <div className="text-3xl mb-3">{service.icon}</div>
+                    <div className="mb-3">
+                      {typeof service.icon === 'string' && service.icon !== 'fingerprint' ? (
+                        <div className="text-3xl">{service.icon}</div>
+                      ) : (
+                        <div className="flex items-center">
+                          {renderServiceIcon(service.icon)}
+                        </div>
+                      )}
+                    </div>
                     <h3 className="text-lg font-bold text-[#10b981] mb-3 group-hover:text-[#ffd700] transition-colors">
                       {service.title}
                     </h3>

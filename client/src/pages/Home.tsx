@@ -234,6 +234,45 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Trabalhos Recentes */}
+      <section className="py-12 bg-zinc-950">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="mb-8 text-center">
+            <h2 className="text-3xl font-bold text-white mb-2">Trabalhos Recentes</h2>
+            <p className="text-zinc-400">Instalações de fechaduras eletrônicas realizadas com perfeição.</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-5xl mx-auto">
+            <div className="overflow-hidden rounded-xl border border-zinc-800">
+              <img 
+                src={`${imageBase}images/WhatsApp Image 2026-08-12 at 18.16.40.jpeg`}
+                alt="Fechadura Eletrônica Intelbras instalada" 
+                className="w-full h-full object-cover hover:scale-105 transition-transform duration-300 aspect-[9/16]"
+              />
+            </div>
+
+            <div className="overflow-hidden rounded-xl border border-zinc-800">
+              <img 
+                src={`${imageBase}images/WhatsApp Image 2026-08-12 at 18.16.40r.jpeg`}
+                alt="Instalação de fechadura digital porta de madeira" 
+                className="w-full h-full object-cover hover:scale-105 transition-transform duration-300 aspect-[9/16]"
+              />
+            </div>
+
+            <div className="overflow-hidden rounded-xl border border-zinc-800 relative bg-zinc-900">
+              <video 
+                src={`${imageBase}images/WhatsApp Video 2026-08-12 at 18.16.17.mp4`}
+                autoPlay 
+                loop 
+                muted 
+                playsInline
+                className="w-full h-full object-cover pointer-events-none aspect-[9/16]"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Diferenciais */}
       <section className="py-16 px-4 bg-[#1a1a1a]">
         <div className="max-w-6xl mx-auto">

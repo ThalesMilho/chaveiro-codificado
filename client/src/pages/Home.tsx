@@ -131,7 +131,7 @@ export default function Home() {
 
       {/* Hero Section - Manchete Matadora */}
       <section className="pt-20 sm:pt-28 pb-8 sm:pb-12 px-4 text-center min-h-screen sm:min-h-screen flex items-center justify-center relative overflow-hidden" style={{
-        backgroundImage: `url(${imageBase}images/hero-bg-automotive-clean.webp)`,
+        backgroundImage: `url(${imageBase}images/aaa.jpeg)`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundAttachment: 'fixed',

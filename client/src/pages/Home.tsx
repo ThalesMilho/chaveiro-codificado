@@ -11,6 +11,7 @@ export default function Home() {
   const phoneLink = "tel:+5562981650264";
   const [showFloatingBtn, setShowFloatingBtn] = useState(false);
   const imageBase = import.meta.env.BASE_URL.replace(/\/+$/, "") + "/";
+  const logoSrc = `${imageBase}images/chaveiro-codificado-logo-web.png`;
 
   // Mostrar botão flutuante após 300px de scroll
   useEffect(() => {
@@ -87,7 +88,7 @@ export default function Home() {
     },
   ];
 
-  const renderServiceIcon = (icon) => {
+  const renderServiceIcon = (icon: string) => {
     if (icon === "fingerprint") {
       return <Fingerprint className="w-8 h-8 text-[#10b981]" />;
     }
@@ -99,10 +100,12 @@ export default function Home() {
       {/* Header Fixo com Link Tel */}
       <header className="fixed top-0 left-0 right-0 bg-[#0f0f0f]/95 backdrop-blur-lg z-50 border-b border-[#333333] py-3 sm:py-4">
         <div className="max-w-6xl mx-auto px-4 flex justify-between items-center gap-2 sm:gap-3">
-          <div className="logo">
-            <h1 className="text-lg sm:text-xl font-bold text-[#ffd700] uppercase tracking-wider">
-              Chaveiro Codificado
-            </h1>
+          <div className="logo shrink-0">
+            <img
+              src={logoSrc}
+              alt="Chaveiro Codificado 24 horas"
+              className="h-10 sm:h-12 w-auto max-w-[150px] sm:max-w-[190px] object-contain"
+            />
           </div>
           <div className="flex gap-2 sm:gap-3 items-center">
             {/* Botão de Ligação - Sempre Visível no Mobile e Desktop */}
@@ -464,9 +467,11 @@ export default function Home() {
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
             <div>
-              <h3 className="text-xl font-bold text-[#ffd700] mb-4">
-                Chaveiro Codificado
-              </h3>
+              <img
+                src={logoSrc}
+                alt="Chaveiro Codificado 24 horas"
+                className="h-16 w-auto max-w-[220px] object-contain object-left"
+              />
             </div>
             <div className="text-gray-300">
               <p className="mb-2">
